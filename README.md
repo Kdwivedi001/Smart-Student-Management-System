@@ -1,4 +1,5 @@
 # Smart Student Management & Analytics System
+[![CI](https://github.com/Kdwivedi001/Smart-Student-Management-System/actions/workflows/ci.yml/badge.svg)](https://github.com/Kdwivedi001/Smart-Student-Management-System/actions)
 
 A full-stack academic records and decision-support application with role-based access, relational data management, automated result analysis, explainable machine learning, and Excel reporting.
 

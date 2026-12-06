@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block title %}{{ status }} · Student Analytics{% endblock %}
+{% block content %}<section class="card auth"><p class="eyebrow">REQUEST STATUS / {{ status }}</p><h1>{{ message }}</h1><p class="muted">The requested action could not be completed.</p><a class="button" href="{{ url_for('home') }}">Return to home</a></section>{% endblock %}

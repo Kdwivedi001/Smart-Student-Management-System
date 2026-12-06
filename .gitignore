@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.pyc
+*.sqlite3
+.coverage
+htmlcov/
+test-results.xml
+.idea/
+.vscode/
